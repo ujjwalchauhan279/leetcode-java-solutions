@@ -6,7 +6,10 @@ class Solution {
 
         inorder(root.left);
         i--;
-        if(i == 0) ans = root.val;
+        if(i == 0){
+            ans = root.val;
+            return;
+        }
         inorder(root.right);
     }
     public int kthSmallest(TreeNode root, int k) {
